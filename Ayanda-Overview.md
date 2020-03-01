@@ -4,7 +4,7 @@ Ayanda Ayanda is an Open Source Android Library that makes it easy to create off
 * [Bluetooth Classic](https://developer.android.com/guide/topics/connectivity/bluetooth), 
 * [Wifi Direct](https://developer.android.com/guide/topics/connectivity/wifip2p), 
 * [Network Service Discovery/Local Area Network](https://developer.android.com/training/connect-devices-wirelessly/nsd) 
- for service discovery and to broadcast a service to nearby devices. 
+ for service discovery and to broadcast a service to nearby Android devices. 
 
 ## Why the need of this library (and documentation)?
 Creating offline networks for Android is challenging due to that different Android OS versions and the varying hardware features across devices. Not all hardware features are standard in Android devices, for example Wifi-Direct is not universally available for Android Devices.
