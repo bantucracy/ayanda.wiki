@@ -37,10 +37,10 @@ Unit Tests:  Unit Tests are needed for Ayanda in order to stabilize it and to ad
 
 The purpose of this activity is to introduce ultrasonic sound into the Ayanda library to create better service discovery, pairing and device-agnostic communication between mobile devices that have, at minimum, a microphone and a speaker. This helps to overcome the nuances in discovery and pairing between devices with different hardware and different Android versions. In essence any device that emit sound and listen to sound, and with proper authentication, can communicate and participate. This will be designed through three features:
 
-    * [ ] Activity 1.1: Device discovery using data over sound
+* [ ] Activity 1.1: Device discovery using data over sound
 
-    * [ ] Activity 1.2: Device pairing using data over sound
-      * [ ] Transmit manifest over Data over Sound
+* [ ] Activity 1.2: Device pairing using data over sound
+  * [ ] Transmit manifest over Data over Sound
 
 ### Activity 2 (code sprint): Ultrasonic + Bluetooth + Wifi + LAN integration
 The purpose of this activity is to abstract the underlying discovery, pairing and communication technologies (LAN, Bluetooth classic, Bluetooth Low Emission, Wifi Direct, Wifi access point, Ultrasonic) in a way that simplifies and standardizes the three main uses of Ayanda: discovery, pairing and data communication between peers. This will allow the library to consider available hardware settings and best decide which particular tool to use when scanning, pairing or connecting.
@@ -49,7 +49,7 @@ The purpose of this activity is to abstract the underlying discovery, pairing an
 
 Ayanda will provide a default end-to-end encryption module for securing communication between nearby devices. This replaceable module is useful for providing an out-of-the-box secure solution which will allow developers and activists to worry less about security.
 
-    * [ ] Activity 1.1: End-to-End data encryption
+* [ ] Activity 1.1: End-to-End data encryption
 
 
-## Objectives
+
