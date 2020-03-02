@@ -4,6 +4,8 @@
 3. [File] -> [New] -> [Import Module] -> Go to Ayanda folder and click the Ayanda sub-folder.
 This will update the `settings.grade` file to add ayanda module: `include ':app', ':ayanda'`.
 
+When first declaring the Ayanda class (`private Ayanda ayanda;`...) You may see an error message in Android Studio that suggests to "add dependency on module 'ayanda'". 
+
 
 ## Usage
  [The example app](https://github.com/bantucracy/ayanda/tree/c6399d5fbbb9c74a1ba5868384b1be724cc68ea0/app/src/main/java/sample) shows how to use Ayanda to discover devices on the local network, through Wifi Direct
