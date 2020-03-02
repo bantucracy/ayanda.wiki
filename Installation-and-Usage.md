@@ -1,4 +1,8 @@
-## Installation
+## Installation (Android Studio)
+1. Git clone Ayanda or Download as Zip file.
+2. If downloaded as Zip file, unzip file.
+3. [File] -> [New] -> [Import Module] -> Go to Ayanda folder and click the Ayanda sub-folder.
+This will update the `settings.grade` file to add ayanda module: `include ':app', ':ayanda'`.
 
 
 ## Usage
@@ -153,3 +157,11 @@ private ArrayAdapter<String> peersAdapter = null;
         }
 ```
 See [Example App](https://github.com/bantucracy/sample-ayanda) for more specific implementation details.
+
+## Webservers for NSD & WifiDirect
+Using NSD/Local Area Network and WifiDirect to connect peers is essentially using traditional Socket connections. Once a connection has been established a _client_ _server_ relationship is established. Ultimately the Android OS decides who is the _groupOwner_. The _groupOwner_ is treated as the _server_ in the server-client relationship. 
+
+The server the user provides must implement the _IServer_ interface. The _IServer_ implementation must be passed to Ayanda by calling Ayanda's `setServer(IServer interface, int hostPort)` method.
+
+### Permissions
+Permissions must be granted for Location, Network.
