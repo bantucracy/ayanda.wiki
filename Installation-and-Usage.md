@@ -68,7 +68,6 @@ try {
 }
 ```
 
-
 Discovering nearby devices by WifiDirect
 ```java
 /* Discovering nearby devices by WifiDirect */
@@ -157,8 +156,29 @@ private ArrayAdapter<String> peersAdapter = null;
             BluetoothDevice device = devices.get(peerNames.get(pos));
             a.btConnect(device); // will trigger "connected" event
         }
+
+  /* register the broadcast receiver with the intent values to be matched */
+    @Override
+    protected void onResume() {
+        super.onResume();
+        a.wdRegisterReceivers();
+    }
+
+    /* unregister the broadcast receiver */
+
+    @Override
+    protected void onPause() {
+        super.onPause();
+        super.onPause();
+        a.wdUnregisterReceivers();
+    }
+}
 ```
 See [Example App](https://github.com/bantucracy/sample-ayanda) for more specific implementation details.
+The peer-to-peer functionality is acted upon by interfaces, which are called by broadcast receivers. When setting up Ayanda, always keep in mind to:
+1. Supply the necessary interface
+2. Register and Unregister Receivers.
+3. If using Wifi Direct or NSD (LAN) supply a custom Server and Custom client class. In these two connection modes, the devices take on a client-server relationship.
 
 ## Webservers for NSD & WifiDirect
 Using NSD/Local Area Network and WifiDirect to connect peers is essentially using traditional Socket connections. Once a connection has been established a _client_ _server_ relationship is established. Ultimately the Android OS decides who is the _groupOwner_. The _groupOwner_ is treated as the _server_ in the server-client relationship. 
