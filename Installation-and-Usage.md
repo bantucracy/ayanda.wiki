@@ -4,7 +4,7 @@
 3. [File] -> [New] -> [Import Module] -> Go to Ayanda folder and click the Ayanda sub-folder.
 This will update the `settings.grade` file to add ayanda module: `include ':app', ':ayanda'`.
 
-When first declaring the Ayanda class (`private Ayanda ayanda;`...) You may see an error message in Android Studio that suggests to "add dependency on module 'ayanda'". 
+4. When first declaring the Ayanda class (`private Ayanda ayanda;`...) You may see an error message in Android Studio that suggests to "add dependency on module 'ayanda'". This is the equivalent of going to `app/build.grade` and adding the following line: `compile project(path: ':ayanda')`.
 
 
 ## Usage
