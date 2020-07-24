@@ -1,8 +1,21 @@
 ## Installation (Android Studio)
+There are two methods to install Ayanda:
+Importing Ayanda as a Module, or "linking" to Ayanda.
+### Import as Module
 1. Git clone Ayanda or Download as Zip file.
 2. If downloaded as Zip file, unzip file.
 3. [File] -> [New] -> [Import Module] -> Go to Ayanda folder and click the Ayanda sub-folder.
 This will update the `settings.grade` file to add ayanda module: `include ':app', ':ayanda'`.
+
+### Linking
+1. Steps 1 & 2 from above as they apply
+2. Within `settings.grade` add the following two lines
+```
+include ':app', ':ayanda'
+project (':ayanda').projectDir = new File('path/to/ayanda/project/folder')
+```
+Note: The "ayanda" folder is not the root folder for Ayanda but is the "ayanda" folder contained within "ayanda".
+Example of [sample implementation](https://github.com/bantucracy/messenger/blob/develop/settings.gradle).
 
 4. When first declaring the Ayanda class (`private Ayanda ayanda;`...) You may see an error message in Android Studio that suggests to "add dependency on module 'ayanda'". This is the equivalent of going to `app/build.grade` and adding the following line: `compile project(path: ':ayanda')`.
 
