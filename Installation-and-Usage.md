@@ -21,7 +21,7 @@ Example of [sample implementation](https://github.com/bantucracy/messenger/blob/
 
 
 ## Usage
- [The example app](https://github.com/bantucracy/ayanda/tree/c6399d5fbbb9c74a1ba5868384b1be724cc68ea0/app/src/main/java/sample) shows how to use Ayanda to discover devices on the local network, through Wifi Direct
+ [The example Messenger App](https://github.com/bantucracy/messenger) shows how to use Ayanda to discover devices on the local network, through Wifi Direct
 and through Bluetooth classic. Actions to be taken when nearby devices are discovered by each discovery method
 are defined by user defined interfaces.
 
