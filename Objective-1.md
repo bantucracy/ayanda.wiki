@@ -3,7 +3,7 @@
 ## Activity 1: Refactoring
 
 Activity 1: Refactoring:
-1. Refactored Ayanda to only discover Ayanda enabled devices when using WiFi Direct, in the past it was discovering all nearby WiFi Direct devices that were broadcasting, overwhelming Ayanda.
+1. Refactored Ayanda to [only discover Ayanda enabled devices when using WiFi Direct](https://github.com/bantucracy/ayanda/pull/54/commits/25bb4bb3ea5c5fbc30a68f349469f58dd608ae7a), in the past it was discovering all nearby WiFi Direct devices that were broadcasting, overwhelming Ayanda.
 
 To successfully limit our discovery enabled Ayanda devices, we unveiled an undocumented work-around from the Android libraries, which is that to a device must first broadcast itself before it is discovered.  
  
