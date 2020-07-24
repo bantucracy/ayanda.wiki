@@ -20,7 +20,7 @@ This project is in Beta stage. It can be used as it is, however essential update
 
 ## Objectives
 ### Objective 1 for stability include:
-Activity 1:
+[Activity 1](https://github.com/bantucracy/ayanda/wiki/Objective-1#activity-1-refactoring):
 Refactoring: this phase is the initial work to be done and it is meant to update old libraries and code and to create unity and clear expectations within the library. This should be refactored so the discovery, pairing and communication are abstracted to the user.
 
 Activity 2 (code sprint):
